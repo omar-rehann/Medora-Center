@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Medora-Center/static/css/main.2951005e.css",
-    "main.js": "/Medora-Center/static/js/main.c893f530.js",
+    "main.js": "/Medora-Center/static/js/main.bf01628c.js",
     "static/media/homebackground.jpg": "/Medora-Center/static/media/homebackground.c42164992b546c516ccd.jpg",
     "static/media/about.jpg": "/Medora-Center/static/media/about.68807cf3d783ce777474.jpg",
     "static/media/blog4.png": "/Medora-Center/static/media/blog4.0b533c20953118c8fd8f.png",
@@ -23,10 +23,10 @@
     "static/media/doctortwo.avif": "/Medora-Center/static/media/doctortwo.44c0d6150e0d0eab0fdb.avif",
     "index.html": "/Medora-Center/index.html",
     "main.2951005e.css.map": "/Medora-Center/static/css/main.2951005e.css.map",
-    "main.c893f530.js.map": "/Medora-Center/static/js/main.c893f530.js.map"
+    "main.bf01628c.js.map": "/Medora-Center/static/js/main.bf01628c.js.map"
   },
   "entrypoints": [
     "static/css/main.2951005e.css",
-    "static/js/main.c893f530.js"
+    "static/js/main.bf01628c.js"
   ]
 }
