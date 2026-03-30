@@ -33,7 +33,7 @@ import Register from "./components/Register/register";
 function App() {
   return (
     <div className="App">
-      <BrowserRouter>
+      <BrowserRouter basename="/Medora-Center">
             <Header/>
       <Routes>
         <Route path="/" element={<Homepage/>}></Route>
