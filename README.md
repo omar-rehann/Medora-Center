@@ -81,4 +81,4 @@ A modern medical website built using React.js that provides information about do
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/omar-rehann/Medora-Center
+git clone https://github.com/omar-rehann/Medora-Center.git
