@@ -1,0 +1,9 @@
+.blog {
+    background-color: #f4f4f4;
+    padding: 20px;
+    padding-top: 60px;
+}
+
+.blog .continer {
+    text-align: center;
+}

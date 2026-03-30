@@ -1,0 +1,33 @@
+.who {
+    padding: 20px;
+    margin: 10px;
+    padding-top: 90px;
+    background-color: #ffffff;
+}
+
+.who .continer {
+    margin-bottom: 20px;
+    position: relative;
+    text-align: center;
+}
+
+.who .continer h3 {
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.who .continer h3::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 3px;
+    background-color: red;
+    border-radius: 10px;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.who .content .image {
+    margin-bottom: 10px;
+}

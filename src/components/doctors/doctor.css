@@ -1,0 +1,28 @@
+.doctors {
+    padding-top: 120px;
+    background-color: #ffffff;
+}
+
+.doctors .continer {
+    text-align: center;
+}
+
+.doctors .continer h3 {
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.doctors .continer h3::before {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 2px;
+    background-color: red;
+    left: 50%;
+    bottom: 0px;
+    transform: translateX(-50%);
+}
+
+.doctors .content {
+    margin-top: 70px;
+}

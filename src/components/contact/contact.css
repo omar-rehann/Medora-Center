@@ -1,0 +1,10 @@
+    .contact {
+        background-color: #ffffff;
+        padding: 10px;
+        margin: 10px 10px;
+    }
+    
+    .contact i {
+        cursor: pointer;
+        font-size: 20px;
+    }

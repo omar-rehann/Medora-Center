@@ -1,0 +1,15 @@
+.servicedetials {
+    padding-top: 100px;
+}
+
+.servicedetials .box {
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    margin: 20px 0;
+    position: relative;
+    padding: 20px;
+    border: solid 0.2px white;
+    margin: 10px 10px;
+    background-color: #f7f7f7;
+    line-height: 3;
+}

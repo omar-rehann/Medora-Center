@@ -1,0 +1,68 @@
+.about {
+    background-color: #f4f4f4;
+    padding: 10px;
+}
+
+.about .text h2,
+.about .static .start h4 {
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.about .text h2::before,
+.about .static .start h4::before {
+    content: "";
+    position: absolute;
+    width: 20%;
+    height: 5px;
+    background-color: red;
+    left: 0px;
+    bottom: 0px;
+    border-radius: 10px;
+}
+
+.about .border-text {
+    margin-top: 10px;
+}
+
+.about .border-text {
+    background-color: #ffffff;
+    padding: 20px;
+    border: solid 1px red;
+    border-radius: 10px;
+}
+
+.about .static {
+    margin-top: 20px;
+}
+
+.about .static .statics {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.about .static .statics .box {
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 10px;
+    border: solid 1px red;
+}
+
+@media (max-width:767px) {
+    .about .static .statics {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .about .static .statics .box {
+        background-color: #ffffff;
+        padding: 10px;
+        border-radius: 10px;
+        margin: 10px 10px;
+        border: solid 1px red;
+        width: 95%;
+    }
+}

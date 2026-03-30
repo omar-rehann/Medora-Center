@@ -1,0 +1,42 @@
+.Reservations {
+    padding-top: 120px;
+    background-color: #ffffff;
+}
+
+.Reservations .continer {
+    text-align: center;
+}
+
+.Reservations .continer h3 {
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.Reservations .continer h3::before {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 2px;
+    background-color: red;
+    left: 50%;
+    bottom: 0px;
+    transform: translateX(-50%);
+}
+
+.Reservations .content {
+    margin-top: 70px;
+}
+
+.Reservations .box {
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+    padding: 20px;
+    position: relative;
+    border: solid 0.2px red;
+    line-height: 3;
+}
+
+.Reservations button {
+    width: 200px;
+}

@@ -1,0 +1,10 @@
+.service {
+    padding: 20px;
+    background-color: #ffffff;
+    padding-top: 120px;
+}
+
+.service .container {
+    text-align: center;
+    margin-top: 10px;
+}
